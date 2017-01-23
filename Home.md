@@ -1,1 +1,2 @@
-This is the first assignment.
+Lab Assignment 1 
+Lab Assignment 2

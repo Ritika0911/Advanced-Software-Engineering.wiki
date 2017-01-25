@@ -21,5 +21,7 @@ URL: https://github.com/Ritika0911/ASE_Assignments/wiki/Lab-Assignment-1
 
 4) Create GitHub Account. Create a repository in remote Github. Clone it to local machine. Create 2 (Source and Documentation) directories in local github. Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.
 
-Local GitHub:
+Local GitHub: 
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%201/Documentation/LocalGit.PNG)
 Remote GitHub: 
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%201/Documentation/RemoteGit.PNG)

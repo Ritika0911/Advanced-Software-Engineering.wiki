@@ -9,6 +9,8 @@ UML Class diagram for the given scenario:
 
 2) Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%201/Documentation/Board.PNG)
+
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%201/Documentation/Milestone1.PNG)
 
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%201/Documentation/Milestone2.PNG)

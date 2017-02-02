@@ -39,4 +39,7 @@ Screenshots of the code:
 
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%202/Documentation/6.PNG)
 
+JSLint
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%202/Documentation/JSLint.PNG)
 
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%202/Documentation/JSLint2.PNG)

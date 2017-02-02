@@ -13,11 +13,30 @@ Code Quality: Check the quality of your code using JavaScript Code Quality Tool 
 WireFrames are below for all the above pages:
 
 Login Page:
-
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%202/Documentation/Login.PNG)
 Register Page:
-
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%202/Documentation/Register.PNG)
 Home Page:
-
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%202/Documentation/HomePage.PNG)
 Directions:
-
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%202/Documentation/Directions.PNG)
 Weather:
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%202/Documentation/Weather.PNG)
+
+Source code is available at the following link:
+https://github.com/Ritika0911/ASE_Assignments/tree/master/Lab%202/Source
+
+Screenshots of the code:
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%202/Documentation/1.PNG)
+
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%202/Documentation/2.PNG)
+
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%202/Documentation/3.PNG)
+
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%202/Documentation/4.PNG)
+
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%202/Documentation/5.PNG)
+
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%202/Documentation/6.PNG)
+
+

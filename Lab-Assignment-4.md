@@ -11,11 +11,10 @@ I have created an Android application that uses Speech to text API
 
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%204/Documentation/Screenshot_20170215-224343.png)
 
-![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%204/Documentation/Screenshot_20170215-224401.png) 
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%204/Documentation/Screenshot_20170215-232901.png)
 
-![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%204/Documentation/Screenshot_20170215-225151.png)
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%204/Documentation/Screenshot_20170215-233036.png)
 
-![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%204/Documentation/Screenshot_20170215-225213.png)
-
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%204/Documentation/Screenshot_20170215-233046.png)
 
 

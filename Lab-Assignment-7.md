@@ -7,7 +7,7 @@ On clicking “Login” button, user should be navigated to “Home” page O
 
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/register1.PNG)
 
-![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/succesfulreg.PNG)
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/successfulreg.PNG)
 
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/login.PNG)
 
@@ -26,10 +26,13 @@ On clicking “Login” button, user should be navigated to “Home” page O
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/Screenshot_20170308-193617.png)
 
 Wireframes:
+
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/Capture1.PNG)
 
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/Capture2.PNG)
 
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/Capture3.PNG)
+
 4.Write at least 3 unit test cases related to your application.
+
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/Capture4.PNG)

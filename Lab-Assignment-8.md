@@ -1,20 +1,39 @@
 Name: Ritika Chowdri Class ID: 16
 
-Complete the following tasks with Ionic Framework: 
-1.Create a basic login with 2 buttons “Login” and “Register”
-On clicking “Login” button, user should be navigated to “Home” page On clicking “Register” button, user should be navigated to “Registration” page 
-![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/homepage.PNG)
+Extend your application created in Lab tutorial 7 with the following:
 
-![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/register1.PNG)
+Use at least one cordova plugin related to your project. Use Yslow to analyse the performance of all your htmls. Deploy your application to your android device.
+
+Objective :
+
+The main objective of this assignment is use a ngcordova plugin for existing lab assignment 7.
+
+Implemented ngcordova OAuth(Facebook login) plugin along with Lab Assignment 7
+
+The main objective of this Lab assignment 7 was to create an ionic application. This application helps to find the nearby events, concerts and their details including maps. This application uses google places, Geo-location of the user and google maps.By using Geo-location of the user, fetching nearby events and their details.
+
+Below are the screenshots that describe the flow of the application.
+
+Firebase Account Authorization
+
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%208/Documentation/Firebase.PNG)
+
+Firebase Account Database
+
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%208/Documentation/Fdatabase.PNG)
+
+Screenshots of web application
+
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/homepage.PNG)
 
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/successfulreg.PNG)
 
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/login.PNG)
 
-2.Home page should have a Mashup using at least Two Web Services (refer to the web services from the following link). One of them should be from the list of knowledge services and they should be different from the two services you used in your Lab 3 assignment. 
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/currentlocation.PNG)
 
-3.Also create a mobile application related to your project. Application should have good UI/UX. Design a good UI using a wireframe tool. 
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%208/Documentation/Markup.PNG)
+
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/Screenshot_20170308-193437.png)
 
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/Screenshot_20170308-193450.png)
@@ -25,14 +44,8 @@ On clicking “Login” button, user should be navigated to “Home” page O
 
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/Screenshot_20170308-193617.png)
 
-Wireframes:
+YSlow Performance
 
-![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/Capture1.PNG)
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%208/Documentation/Ghome.PNG)
 
-![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/Capture2.PNG)
-
-![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/Capture3.PNG)
-
-4.Write at least 3 unit test cases related to your application.
-
-![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%207/Documentation/Capture4.PNG)
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%208/Documentation/Gmain.PNG)

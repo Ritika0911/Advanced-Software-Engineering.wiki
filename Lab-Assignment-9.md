@@ -17,3 +17,15 @@ Below are the screenshots that describe the flow of the application.
 Web application Following screenshots correspond to web application
 
 HomePage of Application after deployment
+![](https://github.com/Ritika0911/ASE_Assignments/tree/master/Lab%209/Documentation/homePage.JPG)
+
+HomePage after search
+![](https://github.com/Ritika0911/ASE_Assignments/tree/master/Lab%209/Documentation/output.JPG)
+
+Private REST Services
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%209/Documentation/RestMashupUsingNodejs.JPG)
+
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%209/Documentation/restutilizingcode.JPG)
+
+Output of sample REST Service
+![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%209/Documentation/SampleRestOutput.JPG)

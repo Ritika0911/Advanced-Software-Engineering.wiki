@@ -51,3 +51,4 @@ I have deployed node.js application. Following is the snapshot:
 
 ![](https://github.com/Ritika0911/ASE_Assignments/blob/master/Lab%2010/Documentation/AWSURLPage.JPG)
 
+URL: http://librarymanagementsystem.rxqh7py2dm.us-west-2.elasticbeanstalk.com/
